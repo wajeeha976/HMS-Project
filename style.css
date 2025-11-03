@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0a1a3c;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 25px;
+    background: #0d2558;
+    color: gold;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.home-bg {
+    background-image: url('images/hotel_lobby_dark.jpg');
+    background-size: cover;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+.menu-card {
+    background: rgba(5, 15, 40, 0.85);
+    border: 2px solid gold;
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    background: gold;
+    color: #0a1a3c;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: rgba(5, 15, 40, 0.8);
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid gold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #102247;
+}
+
+th, td {
+    border: 1px solid gold;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+th {
+    background: #0d2558;
+    color: gold;
+}
+
+a.back-btn, .edit-btn, .delete-btn, .service-btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    margin: 2px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.back-btn { background: gold; color: #0a1a3c; }
+.edit-btn { background: #008cff; color: white; }
+.delete-btn { background: red; color: white; }
+.service-btn { background: purple; color: white; }
+
+a:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, select, button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid gold;
+}
+
+button {
+    background: gold;
+    color: #0a1a3c;
+    font-weight: bold;
+}
+
+label {
+    color: gold;
+    font-weight: bold;
+}
